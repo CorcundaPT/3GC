@@ -18,31 +18,28 @@ There will be four types of Fatigue being Exhaust for Body and Block, Dazed for 
 ## Health and Mana Fatigue
 
 - Heal is the amount of damage a creature can take until is knockout.
-- Mana is the fuel of magical essence allowing a creature to cast a spell.
 - Mana Fatigue creature can't use spells.
 
-Increase Maximum Health: Glyph, Talent; <br>
-Increase Maximum Mana: Equipment, Glyph, Talent; <br>
-Increase Mana Fatigue Capacity: Equipment, Glyph, Talent;
+Increase Maximum Health: Talent;
+Increase Mana Fatigue Capacity: Equipment, Talent.
 
 ## Basic Attributes
-
 - Body, the physical attribute.
 - Mind, the mental attribute.
 - Soul, the spiritual attribute.
 
-Increase Basic Attribute: Glyph, Talent
+Increase Basic Attribute: Talent.
 
 ## Combat Attributes
 - Melee attribute, the ability to hit with melee weapons. (Body+Soul)/2
 - Ranged attribute, the ability to hit with ranged weapons. (Body+Mind)/2
 - Magic attribute, the ability to cast and hit with magical spells. (Mind+Soul)/2
 
-To score a critical hit must roll below one tenth of the target value. <br>
-Any weapon and spell can critical hit but scrolls and consumables can't. <br>
+To score a critical hit must roll below one tenth of the target value. 
+Any weapon and spell can critical hit but scrolls and consumables can't.
 On a critical hit, any damage or effect are doubled.
 
-Increase Combat Attributes: Basic Attributes, Glyph, Talent;
+Increase Combat Attributes: Basic Attributes, Talent.
 
 ## Defense Attributes
 Any Defense Attribute starts at 25% of its Basic Attribute.
@@ -51,14 +48,15 @@ Any Defense Attribute starts at 25% of its Basic Attribute.
 - Ward attribute, the ability to deflect a magical attack. Uses the Mind attribute.
 
 Depending the armor, the attributes change de ratio
+
 | Armor  | Dodge | Defense |
 | ------ | ----- | ------- |
-| Heavy  | +0%   |  +75%   |
-| Medium | +25%  |  +50%   |
-| Light  | +50%  |  +25%   |
-| None   | +75%  |  +0%    |
+| Heavy  | +0%   | +75%    |
+| Medium | +20%  | +50%    |
+| Light  | +50%  | +25%    |
+| None   | +75%  | +0%     |
 
-Increase the Defense Attrbiutes: Armor, Basic Attribute, Glyph
+Increase the Defense Attributes: Armor, Basic Attribute.
 
 ## Fatigue
 - An Exhausted creature reduces the Body, Block, Melee, and Ranged attribute in half.
@@ -165,101 +163,127 @@ Increase the Defense Attrbiutes: Armor, Basic Attribute, Glyph
 - Shapeshifter
 
 ---
-
 # Talents
 
 The character gains a Talent Point **every 4h sessions** to enhance the attributes or unlock new abilities.
 
 ## Cost 1
 
-### Body Training (Cost 1)
-> +1 Body Attribute 
+> [!talent] Body Training
+> *Basic Attribute, Body Attribute*
+> 
+> Increase **Body** Attribute by 1.
 
-### Mind Training (Cost 1)
-> +1 Mind Attribute
+> [!talent] Mind Training
+> *Basic Attribute, Mind Attribute*
+> 
+> Increase **Mind** Attribute by 1.
 
-### Soul Training (Cost 1)
-> +1 Soul Attribute
+> [!talent] Soul Training
+> *Basic Attribute, Soul Attribute*
+> 
+> Increase **Soul** Attribute by 1.
 
 ## Cost 2
 
-## Cost 3
+> [!talent] Aero Push
+> *Spellcasting, Aeromancy*
+> 
+> When casting a spell, you can upscale it to **Push** a creature in any direction.
+> 
+> For each upscale the spell **Push** a creature 2m.
+> 
+> Different sized creature are not affected in the same way. Big creatures take more **Push** force while smaller creatures **Push** further. For every 2m a creature is **Pushed** against a surface, the creature takes 1 **Impact** damage. If it's **Pushed** against other creature, both take damage as if the second creature was affected by the spell.
+> 
+> You can upscale it up to a number of times equal to the number of times you took this talent.
 
-## Cost 4
+> [!talent] Pyro Burn
+> *Spellcasting, Pyromance*
+> 
+> When casting a spell, you can upscale it to apply **Burn** stacks.
+>
+> For each upscale the spell applies 1 **Burn** stack. You can upscale it up to a number of times equal to the number of time you took this talent.
+>
+> When a creature with a **Burn** stack ends it's turn, the creature take **Fire** damage equal to the amount of **Burn** stacks. After damage resolution, **Burn** stacks are reduced by 1.
+
+> [!talent] Pyro Explosion
+> *Spellcasting, Pyromance*
+> 
+> When upscale a spell to cast **Explosion**, remove **Burn** stack to deal damage.
+> 
+> For each upscale the spell removes 1 **Burn** stack and deal 2 **Fire** damage to the targets. You can upscale it up to a number of times equal to the number of times you took this talent.
 
 ## Cost 5
 
-### Mana Extender (Cost 5)
-> +1 Mana Fatigue Capacity
+> [!talent] Mana Extender
+> Increase **Mana Fatigue** capacity by 1.
 
-### Vitality Extender (Cost 5)
-> +1 Maximum Health
+> [!talent] Vitality Extender
+> Increase **Maximum Health** by 1.
 
 ## Cost 10
 
-### Signature Spell (Cost 10)
-> After each rest, choose one spell that can be cast even at maximum Mana Fatigue *capacity* until the next Rest. <br>
-> The stored spell can only have a number of upscale up to 1/10 of the Magic Attribute without penalties.
+> [!talent] Signature Spell
+> After each **Full Rest**, choose one spell that can be cast even at **Mana Fatigue** and lasts until it is swapped.
+> 
+> *The stored spell must have a Spell Power up to 1/10 of Magic Attack.*
+
+---
+# Melee Weapons
+
+> [!meleeweapon] Great Axe
+> **Weapon:** *Axe*
+> **Type:** *Heavy, Two-handed*
+> **Damage:** 3
+
+> [!meleeweapon] Hatchet
+> **Weapon:** *Axe*
+> **Type:** *Light, Throw (10m)*
+> **Damage:** 1
+
+# Ranged Weapons
+
+> [!rangedweapon] Hand Crossbow
+> **Weapon:** *Crossbow*
+> **Type:** *Light, Range (30m)*
+> **Damage:** 1
+
+> [!rangedweapon] Heavy Crossbow
+> **Weapon:** *Crossbow*
+> **Type:** *Heavy, Range (30m), Two-handed*
+> **Damage:** 3
+
+> [!rangedweapon] Light Crossbow
+> **Weapon:** *Crossbow*
+> **Type:** *Range (30m), Two-handed*
+> **Damage:** 2
+
+> [!rangedweapon] Longbow
+> **Weapon:** *Bow*
+> **Type:** *Heavy; Range (60m); Two-handed*
+> **Damage:** 2
+
+> [!rangedweapon] Shortbow
+> **Weapon:** *Bow*
+> **Type:** *Range (30m); Two-handed*
+> **Damage:** 2
 
 ---
 
-# Weapons
+Armor:
 
-## Melee Weapons
+Armor are customized to the user making it have all types of effect. The most common with no extra effects follow the rules of the table below.
 
-### Great Axe
-> Melee Weapon - Axe <br>
-> Type: Heavy, Two-handed <br>
-> Damage: 3
+| Armor  | Dodge | Defense |
+| ------ | ----- | ------- |
+| Heavy  | +0%   |  +75%   |
+| Medium | +20%  |  +50%   |
+| Light  | +50%  |  +25%   |
+| None   | +75%  |  +0%    |
 
-### Hatchet
-> Melee Weapon - Axe <br>
-> Type: Light, Throw (10m) <br>
-> Damage : 1
-
-## Ranged Weapons
-
-### Hand Crossbow
-> Ranged Weapon - Crossbow <br>
-> Type: Light, Range (30m) <br>
-> Damage: 1
-
-### Heavy Crossbow
-> Ranged Weapon - Crossbow <br>
-> Type: Heavy, Range (30m), Two-handed <br>
-> Damage: 3
-
-### Light Crossbow
-> Ranged Weapon - Crossbow <br>
-> Type: Range (30m), Two-handed <br>
-> Damage: 2
-
-### Longbow
-> Ranged Weapon - Bow <br>
-> Type: Heavy; Range (60m); Two-handed <br>
-> Damage: 2
-
-### Shortbow
-> Ranged Weapon - Bow <br>
-> Type: Range (30m); Two-handed <br>
-> Damage: 2
-
----
-
-# Armor:
-
-Armor are costumizeble to the user making it have all types of effect. The most common with no extra effects follow the rules of the table below.
-
-| Armor | Dodge | Defense |
-|-------|-------|---------|
-| Heavy | +0%   |  +75%   |
-| Medium| +25%  |  +50%   |
-| Light | +50%  |  +25%   |
-| None  | +75%  |  +0%    |
-
-Defense bonus will be to Block or Ward depending on the type of armor. Armors focus on Block are made out of heavy and resistant metal, while Ward focus armors are covered in heavy sigils helping the user resist spells.  
-
-There could be costume armor where in an heavy armor give 25% Block and 50% Ward splitting the defense bonus for both defenses. When splitting defenses, it can only be made for every 25%.
+Defense bonus will be to Block or Ward depending on the type of armor.<br>
+Armors focus on Block are made out of heavy and resistant metal, while Ward focus armors are covered in heavy sigils helping the user resist spells. <br>
+There could be costume armor where in an heavy armor give 25% Block and 50% Ward spliting the defense bonus for both defenses. When spliting defenses, it can only be made for every 25%.
 
 ---
 
@@ -281,11 +305,11 @@ Spell are focused in a small point at originating the effect. The caster can ups
 - +2m Radius / upscale;
 - +4m Cone / upscale;
 - +6m Line / upscale;
-> Any spell cast with a Line area, has always 2m width. For example, casting a effect in Line like a wall, the wall will have a length of 6m and a width and height of 2m.
+> Any spell cast with a Line area, has always 2m width. For example, casting a effect in Line like a wall, the wall will have a lentgh of 6m and a width and height of 2m.
 
 ### Duration
 
-The effects of a spell occurs for a split second. The caster can upscale spell so the effect persiste for a longer period of time. It can be increase by time or while concentrate.
+The effects of a spell occures for a split secong. The caster can upscale spell so the effect preciste for a longer period of time. It can be increase by time or while concentrate.
 - +1 Round / upscale;
 - Concentrate on one spell until it lose focus;
 
@@ -299,14 +323,43 @@ The spell has is origin on the caster since its energy is being manipulated by t
 Pain can be caused by weapons or emotion, spells do it both. The caster can upscale a spell making it deadlier. It can increase the damage by the following:
 - +1 Damage / upscale;
 
-The damage type will depend what element the caster is manipulating.
+The damage tpe will depend what element the caster is manipulating.
 
 ### Elemental Effect
 
 Energy in spells create all type of effects depending on where the caster extract it. The caster can upscale a spell to create a elementar effect. It can increase the potency of the effect by the following:
 - +1 Stack of Elemental Effect / upscale;
 
-Each element has its own elemental effects to unlock on the talents area.
+Each element has its own effect.
+
+### Astralmancy
+
+- +1 Echo Stack / upscale
+> Whenever a creature is hit by a spell while having an Echo stack, the spell increases one of its properties like an upscale. <br>
+> At the moment the spell hits, all echo spells are consumed and the caster choose the properties that are upscaled by the number of Echo stacks.
+
+### Aeromancy
+
+- +2m push or pull / upscale
+> Manipulating wind to cast a spell is powerfull enouth to knock down or blow away any creature. Depending on their size more or less powerfull. <br>
+> A creture hit by this spell can be push away or pulled toward the origin point of the spell.
+
+### Cryomancy
+
+- +1 Frost Stack / upscale
+> Cold temperature can slow a creture down. <br>
+> While a creature has a Frost stack, its speed is reduced by 2m. If the creature has negative speed, the creature takes damage at the end of its turn equal to half of the negative speed.
+
+### Pyromancy
+
+- Burn (passive): No Burn stack (+1 Burn / Mana)
+> At the end of the burned creature's turn, the creature takes Pyro damage equal to the amount of Burn stacks.
+> After resolution reduce Burn stacks by 1.
+
+### Shockmancy
+
+- +1 Chain / upscale
+> Deal damage to any amount of creature equal to the chain.
 
 ---
 
@@ -364,6 +417,11 @@ Geomancy
 | - (bonus to attack?)
 |
 | - (Shadow cloud)
+
+
+
+
+
 
 \\
 |Status damage builds up against Body stats (example: 20 burn on 15 body creature, deals 1 burn damage at the start of the turn passing all defences. 20 burn on 10 body creature deals 2burn damage.)
@@ -443,73 +501,3 @@ Wound- A creature with a Wound as the Dodge defense reduced by 1 until the targe
 \\
 Use different termenology for Mana Fatigue. This describes who magicaly exhausted are the creature.
 //
-
----
-
-# REMOVER
-
----
-
-# Glyphs
-
-The character unlock Glyph Slots **every 40h sessions** to enhance the attributes or unlock new abilities.
-
-> **Glyphs abaixo para rever**
-
-## Size 1
-
-### Anxiety (Size 1)
-> +5 Dodge Attribute
-
-### Masochist (Size 1)
-> +5 Block Attribute
-
-### Dementia (Size 1)
-> +5 Ward Attribute
-
-### Precise Swings (Size 1)
-> +10 on all Melee Weapon's Skill.
-
-### Precise Shoot (Size 1)
-> +10 on all Ranged Weapon's Skill.
-
-### Precise Concentration (Size 1)
-> +10 on all Magic Spell's Skill.
-
-### Powerful Swings (Size 1)
-> +1 damage on Melee Weapons.
-
-### Powerful Shoot (Size 1)
-> +1 damage on Ranged Weapons.
-
-### Powerful Concentration (Size 1)
-> +1 damage on Magic Spells.
-
-### Signature Spell (Size 1)
-> After each rest, choose one spell to cast without impose Mana Fatigue until the next Rest. <br>
-> The stored spell can only have a number of upscales up to 1/10 of the Magic Attribute without penalties. <br>
-> This spell can be cast even with Mana Fatigue at maximum capacity.
-
----
-
-# Spells 
-
-### Astralmancy
-
-- +1 Echo Stack / upscale
-> Whenever a creature is hit by a spell while having an Echo stack, the spell increases one of its properties like an upscale. <br>
-> At the moment the spell hits, all echo spells are consumed and the caster choose the properties that are upscaled by the number of Echo stacks.
-
-### Aeromancy
-
-- +2m push or pull / upscale
-> Manipulating wind to cast a spell is powerfull enouth to knock down or blow away any creature. Depending on their size more or less powerfull. <br>
-> A creture hit by this spell can be push away or pulled toward the origin point of the spell.
-
-### Cryomancy
-
-- +1 Frost Stack / upscale
-> Cold temperature can slow a creture down. <br>
-> While a creature has a Frost stack, its speed is reduced by 2m. If the creature has negative speed, the creature takes damage at the end of its turn equal to half of the negative speed.
-
----
