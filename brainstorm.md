@@ -14,9 +14,6 @@ Spellcasting is customizable making the spellcaster use their imagination to cre
 ### Health Points
 Is the amount of damage a creature can take until falling unconscious.
 
-### Mana Fatigue
-Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell.
-
 ### Body
 Is the physical capabilities.
 
@@ -29,43 +26,57 @@ Is the spiritual capabilities.
 ### Luck
 This not an attribute but a pool to manipulate dices, making it easier to achieve the desirable outcomes. The more a creature fails, the bigger the pool gets.
 
-### Exhaustion
-Makes it harder on physical activities. Reduces **Body** attribute, **Block** defense, **Melee** and **Range** attack in half.
-
 ## Combat Attributes
-**Melee Attack** is the ability to hit with melee weapons.
+
+### Melee Attack
+The ability to hit with melee weapons.
 > ( Body + Soul ) / 2
 
-**Range Attack** is the ability to hit with ranged weapons.
+### Range Attack
+The ability to hit with ranged weapons.
 > ( Body + Mind ) / 2
 
-**Magic Attack** is the ability to cast and hit with magical spells.
+### Magic Attack
+The ability to cast and hit with magical spells.
 > ( Mind + Soul ) / 2
 
-**Critical Hits** can be achieved by 
-To score a critical hit must roll below one tenth of the target value. 
+### Critical Hits
+To score a critical hit, must roll above one tenth of the target value.
 Any weapon and spell can critical hit but scrolls and consumables can't.
-On a critical hit, any damage or effect are doubled.
+On a critical hit, the damage and effects are doubled.
 
-## Defense Attributes
-Any Defense Attribute starts at 25% of its Basic Attribute.
-- Dodge attribute, the ability to dodge an attack. Uses the Soul attribute.
-- Block attribute, the ability to deflect a physical attack. Uses the Body attribute.
-- Ward attribute, the ability to deflect a magical attack. Uses the Mind attribute.
+## Defence Attributes
 
-Depending the armor, the attributes change de ratio.
+### Dodge
+The ability to avoid getting hit by attack. To **Dodge** an attack the attribute used is **Soul**.
 
-| Armor  | Dodge | Defense |
+### Block and Ward Defence
+The ability to mitigate incoming damage. Depending the if it's physical or magical damage the attribute used is either **Body** of **Mind**.
+
+Depending the armor, the ratio of attributes changes.
+
+| Armor  | Dodge | Defence |
 | ------ | ----- | ------- |
-| Heavy  | +0%   | +75%    |
-| Medium | +20%  | +50%    |
-| Light  | +50%  | +25%    |
-| None   | +75%  | +0%     |
+| Heavy  | 25%   | 100%    |
+| Medium | 50%   | 75%     |
+| Light  | 75%   | 50%     |
+| None   | 100%  | 25%     |
+
+*Defence is shared between Block and Ward being all to Block and none to Ward. To divide Defence, the separation must be every 25%.*
 
 ## Fatigue
-- An Exhausted creature reduces the Body, Block, Melee, and Ranged attribute in half.
-- A Dazed creature reduces the Mind, Dodge, Ranged, and Magic attribute in half.
-- A Scared creature reduces the Soul, Ward, Melee, and Magic attribute in half.
+
+### Exhaustion
+Makes it harder on physical activities. Reduces **Body** attribute, **Block** defence, **Melee** and **Range** attack by one stage.
+
+### Dizziness
+Makes it harder on Mental concentration. Reduces **Mind** attribute, **Ward** defence, **Range** and **Magic** attack by one stage.
+
+### Madness
+Makes it harder on spiritual presence. Reduces **Soul** attribute, **Dodge** defence, **Melee** and **Magic** attack by one stage.
+
+### Mana Fatigue
+Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell.
 
 ---
 
@@ -165,43 +176,60 @@ The character gains a Talent Point **every session** to enhance the attributes o
 > *The stored spell must have a Spell Power up to 1/10 of Magic Attack.*
 
 ---
-# Melee Weapons
 
-> [!meleeweapon] Great Axe
+# Equipment
+
+## Melee Weapons
+
+### Great Axe
 > **Weapon:** *Axe*
+> 
 > **Type:** *Heavy, Two-handed*
+> 
 > **Damage:** 3
 
-> [!meleeweapon] Hatchet
+### Hatchet
 > **Weapon:** *Axe*
+> 
 > **Type:** *Light, Throw (10m)*
+> 
 > **Damage:** 1
 
-# Ranged Weapons
+## Ranged Weapons
 
-> [!rangedweapon] Hand Crossbow
+### Hand Crossbow
 > **Weapon:** *Crossbow*
+> 
 > **Type:** *Light, Range (30m)*
+> 
 > **Damage:** 1
 
-> [!rangedweapon] Heavy Crossbow
+### Heavy Crossbow
 > **Weapon:** *Crossbow*
+> 
 > **Type:** *Heavy, Range (30m), Two-handed*
+> 
 > **Damage:** 3
 
-> [!rangedweapon] Light Crossbow
+### Light Crossbow
 > **Weapon:** *Crossbow*
+> 
 > **Type:** *Range (30m), Two-handed*
+> 
 > **Damage:** 2
 
-> [!rangedweapon] Longbow
+### Longbow
 > **Weapon:** *Bow*
+> 
 > **Type:** *Heavy; Range (60m); Two-handed*
+> 
 > **Damage:** 2
 
-> [!rangedweapon] Shortbow
+### Shortbow
 > **Weapon:** *Bow*
+> 
 > **Type:** *Range (30m); Two-handed*
+> 
 > **Damage:** 2
 
 ---
