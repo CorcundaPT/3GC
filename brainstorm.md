@@ -1,45 +1,51 @@
 # Expectation
 
-This is a TTRPG on a high magical fantasy world. Anyone can swing a sword, shoot a bow, or cast a spell. To cast spells, you just need to roll below the target and can't have Mana Fatigue.
-(no mana but roll above or take “damage”?)
+This is a TTRPG on a high magical fantasy world. Anyone can swing a sword, shoot a bow, or cast a spell.
 
-It will contain 3 Action Economy, 3 Main Attributes, multiple skills, and multiple Glyphs and Talents to personalise the character. Glyphs are a passive the character has and can be swapped after a rest, while Talents will give bonus and ability, creating different actions. Every level a character receives 1 Talent Point to spend on Talents.
+It will contain 3 Action Economy, 3 Main Attributes, multiple skills, and multiple Talents to personalise the character. 
+Talents can increase Attributes or unlock new abilities to use on adventures.
 
-Talents can increase Attributes, Defenses, bonus, damage, or even unlock new abilities to use on adventures.
-
-Spellcasting is customizable making the spellcaster use their imagination to create spells. There will be tomes that contain spells on it, to help imagination on the player, or to help the caster casting the spell reducing the penalty of casting upscaled spells.
-
-There will be four types of Fatigue being Exhaust for Body and Block, Dazed for Mind and Dodge, Scared for Soul and Ward and Mana for casting spells. The players can induce one of the Fatigues, not including Mana, on self to restore Health or recover from Mana Fatigue.
+Spellcasting is customizable making the spellcaster use their imagination to create spells. 
 
 ---
 
 # Attributes
 
-## Health and Mana Fatigue
+### Health Points
+Is the amount of damage a creature can take until falling unconscious.
 
-- Heal is the amount of damage a creature can take until is knockout.
-- Mana Fatigue creature can't use spells.
+### Mana Fatigue
+Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell.
 
-Increase Maximum Health: Talent;
-Increase Mana Fatigue Capacity: Equipment, Talent.
+### Body
+Is the physical capabilities.
 
-## Basic Attributes
-- Body, the physical attribute.
-- Mind, the mental attribute.
-- Soul, the spiritual attribute.
+### Mind
+Is the mental capabilities.
 
-Increase Basic Attribute: Talent.
+### Soul
+Is the spiritual capabilities.
+
+### Luck
+This not an attribute but a pool to manipulate dices, making it easier to achieve the desirable outcomes. The more a creature fails, the bigger the pool gets.
+
+### Exhaustion
+Makes it harder on physical activities. Reduces **Body** attribute, **Block** defense, **Melee** and **Range** attack in half.
 
 ## Combat Attributes
-- Melee attribute, the ability to hit with melee weapons. (Body+Soul)/2
-- Ranged attribute, the ability to hit with ranged weapons. (Body+Mind)/2
-- Magic attribute, the ability to cast and hit with magical spells. (Mind+Soul)/2
+**Melee Attack** is the ability to hit with melee weapons.
+> ( Body + Soul ) / 2
 
+**Range Attack** is the ability to hit with ranged weapons.
+> ( Body + Mind ) / 2
+
+**Magic Attack** is the ability to cast and hit with magical spells.
+> ( Mind + Soul ) / 2
+
+**Critical Hits** can be achieved by 
 To score a critical hit must roll below one tenth of the target value. 
 Any weapon and spell can critical hit but scrolls and consumables can't.
 On a critical hit, any damage or effect are doubled.
-
-Increase Combat Attributes: Basic Attributes, Talent.
 
 ## Defense Attributes
 Any Defense Attribute starts at 25% of its Basic Attribute.
@@ -47,7 +53,7 @@ Any Defense Attribute starts at 25% of its Basic Attribute.
 - Block attribute, the ability to deflect a physical attack. Uses the Body attribute.
 - Ward attribute, the ability to deflect a magical attack. Uses the Mind attribute.
 
-Depending the armor, the attributes change de ratio
+Depending the armor, the attributes change de ratio.
 
 | Armor  | Dodge | Defense |
 | ------ | ----- | ------- |
@@ -56,8 +62,6 @@ Depending the armor, the attributes change de ratio
 | Light  | +50%  | +25%    |
 | None   | +75%  | +0%     |
 
-Increase the Defense Attributes: Armor, Basic Attribute.
-
 ## Fatigue
 - An Exhausted creature reduces the Body, Block, Melee, and Ranged attribute in half.
 - A Dazed creature reduces the Mind, Dodge, Ranged, and Magic attribute in half.
@@ -65,33 +69,7 @@ Increase the Defense Attributes: Armor, Basic Attribute.
 
 ---
 
-# Skills
-
-> **Repensar se as skill são fixas ou tags com niveis para os players usarem** <br>
-> Ideia de manter como skills fixas mas tem de aprender em vez de estar sempre a dar scale pelo atributo.
-
-> **Rever Skills**
-
-## Passive
-- Awareness
-- Balance
-- Magic Sense
-
-## Basic Skills
-- Animal Control
-- Alchemy
-- Athletics
-- Craft
-- Deceive
-- Entertaining
-- Hunt
-- Lore (specify)
-- Medicine
-- Social
-- Stealth
-- Thievery
-
-> **Rever Skills**
+# Combat Skills
 
 ## Weapon Skills
 - Axe
@@ -107,86 +85,38 @@ Increase the Defense Attributes: Armor, Basic Attribute.
 
 ## Magic Skills
 - Aeromancy
-- Astralmancy
 - Cryomancy
-- Floramancy
 - Geomancy
 - Hydromancy
-- Lumomancy
-- Necromancy
 - Pyromancy
 - Shockmancy
-- Umbramancy
 
 ---
 
-# Specialisation:
-
-> **Repensar a idea de specialisations, possivelmente passer para preset builds** <br>
-> As specialisations vão ser um conjunto de talents que fazem sync entre elas. <br>
-> Vai haver preset builds para facilitar jogares novatos.
-
-## Artist
-- Dancer
-- Musician
-- Painter
-
-## Artisan
-- Alchemist
-- Engineer
-- Runecrafter
-
-## Mercenary
-- Archer
-- Assassin
-- Crusader
-- Knight
-
-## Scholar
-- Aeromancy
-- Astralmancy
-- Cryomancy
-- Floramancy
-- Geomancy
-- Hydromancy
-- Lumomancy
-- Necromancy
-- Pyromancy
-- Shockmancy
-- Umbramancy
-
-## Tribalist
-- Beast Master
-- Elementalist
-- Divenist
-- Naturalist
-- Shapeshifter
-
----
 # Talents
 
-The character gains a Talent Point **every 4h sessions** to enhance the attributes or unlock new abilities.
+The character gains a Talent Point **every session** to enhance the attributes or unlock new abilities.
 
 ## Cost 1
 
-> [!talent] Body Training
+### Body Training
 > *Basic Attribute, Body Attribute*
 > 
 > Increase **Body** Attribute by 1.
 
-> [!talent] Mind Training
+### Mind Training
 > *Basic Attribute, Mind Attribute*
 > 
 > Increase **Mind** Attribute by 1.
 
-> [!talent] Soul Training
+### Soul Training
 > *Basic Attribute, Soul Attribute*
 > 
 > Increase **Soul** Attribute by 1.
 
 ## Cost 2
 
-> [!talent] Aero Push
+### Aero Push
 > *Spellcasting, Aeromancy*
 > 
 > When casting a spell, you can upscale it to **Push** a creature in any direction.
@@ -197,7 +127,7 @@ The character gains a Talent Point **every 4h sessions** to enhance the attribut
 > 
 > You can upscale it up to a number of times equal to the number of times you took this talent.
 
-> [!talent] Pyro Burn
+### Pyro Burn
 > *Spellcasting, Pyromance*
 > 
 > When casting a spell, you can upscale it to apply **Burn** stacks.
@@ -206,7 +136,7 @@ The character gains a Talent Point **every 4h sessions** to enhance the attribut
 >
 > When a creature with a **Burn** stack ends it's turn, the creature take **Fire** damage equal to the amount of **Burn** stacks. After damage resolution, **Burn** stacks are reduced by 1.
 
-> [!talent] Pyro Explosion
+### Pyro Explosion
 > *Spellcasting, Pyromance*
 > 
 > When upscale a spell to cast **Explosion**, remove **Burn** stack to deal damage.
@@ -215,15 +145,21 @@ The character gains a Talent Point **every 4h sessions** to enhance the attribut
 
 ## Cost 5
 
-> [!talent] Mana Extender
+### Mana Extender
+> *Mana Fatigue*
+>
 > Increase **Mana Fatigue** capacity by 1.
 
-> [!talent] Vitality Extender
+### Vitality Extender
+> *Health Points*
+> 
 > Increase **Maximum Health** by 1.
 
 ## Cost 10
 
-> [!talent] Signature Spell
+### Signature Spell
+> *Spellcasting*
+> 
 > After each **Full Rest**, choose one spell that can be cast even at **Mana Fatigue** and lasts until it is swapped.
 > 
 > *The stored spell must have a Spell Power up to 1/10 of Magic Attack.*
