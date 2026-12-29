@@ -45,24 +45,11 @@ To score a critical hit, must roll above one tenth of the target value.
 Any weapon and spell can critical hit but scrolls and consumables can't.
 On a critical hit, the damage and effects are doubled.
 
-## Defence Attributes
-
 ### Dodge
 The ability to avoid getting hit by attack. To **Dodge** an attack the attribute used is **Soul**.
 
 ### Block and Ward Defence
 The ability to mitigate incoming damage. Depending the if it's physical or magical damage the attribute used is either **Body** of **Mind**.
-
-Depending the armor, the ratio of attributes changes.
-
-| Armor  | Dodge | Defence |
-| ------ | ----- | ------- |
-| Heavy  | 25%   | 100%    |
-| Medium | 50%   | 75%     |
-| Light  | 75%   | 50%     |
-| None   | 100%  | 25%     |
-
-*Defence is shared between Block and Ward being all to Block and none to Ward. To divide Defence, the separation must be every 25%.*
 
 ## Fatigue
 
@@ -76,7 +63,7 @@ Makes it harder on Mental concentration. Reduces **Mind** attribute, **Ward** de
 Makes it harder on spiritual presence. Reduces **Soul** attribute, **Dodge** defence, **Melee** and **Magic** attack by one stage.
 
 ### Mana Fatigue
-Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell.
+Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell. **Mana Fatigue** can be reduce by resting for 1 hour.
 
 ---
 
@@ -234,34 +221,32 @@ The character gains a Talent Point **every session** to enhance the attributes o
 
 ---
 
-Armor:
+## Armor
 
 Armor are customized to the user making it have all types of effect. The most common with no extra effects follow the rules of the table below.
 
-| Armor  | Dodge | Defense |
+| Armor  | Dodge | Defence |
 | ------ | ----- | ------- |
-| Heavy  | +0%   |  +75%   |
-| Medium | +20%  |  +50%   |
-| Light  | +50%  |  +25%   |
-| None   | +75%  |  +0%    |
+| Heavy  | 25%   | 100%    |
+| Medium | 50%   | 75%     |
+| Light  | 75%   | 50%     |
+| None   | 100%  | 25%     |
 
-Defense bonus will be to Block or Ward depending on the type of armor.<br>
-Armors focus on Block are made out of heavy and resistant metal, while Ward focus armors are covered in heavy sigils helping the user resist spells. <br>
-There could be costume armor where in an heavy armor give 25% Block and 50% Ward spliting the defense bonus for both defenses. When spliting defenses, it can only be made for every 25%.
+*Defence is shared between Block and Ward being all to Block and none to Ward. To divide Defence, the separation must be every 25%.*
 
 ---
 
 # Spells
 
-Casting a spell uses both Mind and Soul, the caster takes their Magic roll and subtract the amount of up scales the caster choose to cast the spell times five. For example, a caster with a Magic score of 75 upscales a spell for 3, giving a penalty of 15 reducing the target score to a 60.
+## Upscaling a spells
 
-If the caster fails the roll, the caster can choose to not cast the spell or cast it but takes 1 Mana Fatigue. <br>
-A creature as no Mana Fatigue slot empty, are unable cast any more spells until it reduces the Mana Fatigue. <br>
-Mana Fatigue can be reduced by 1 after a rest.
+The caster takes their **Magic Attack** and subtract the amount of **Upscales** imbued int their spell times five. For example, a caster with a **Magic Attack** of 75 **Upscales** a spell by 3, giving a penalty of 15 reducing the **Magic Attack** to a 60.
 
-> **Criar talents e Glyphs que reduzem o requesito de fazer spells mais fortes.**
+If the caster fails the roll, the caster can choose to not cast the spell or cast it but take one **Mana Fatigue**.
 
-## Basic Upscales on spells
+A creature with **Mana Fatigue** at full capacity, are unable cast any more spells until it reduces the **Mana Fatigue**.
+
+**Mana Fatigue** can be reduced by resting for 1 hour.
 
 ### Area
 
