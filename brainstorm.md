@@ -1,5 +1,7 @@
 # Expectation
 
+D100 system roll under.
+
 This is a TTRPG on a high magical fantasy world. Anyone can swing a sword, shoot a bow, or cast a spell.
 
 It will contain 3 Action Economy, 3 Main Attributes, multiple skills, and multiple Talents to personalise the character. 
@@ -62,14 +64,16 @@ Makes it harder on Mental concentration. Reduces **Mind** attribute, **Ward** de
 ### Madness
 Makes it harder on spiritual presence. Reduces **Soul** attribute, **Dodge** defence, **Melee** and **Magic** attack by one stage.
 
-### Mana Fatigue
-Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Fatigue**, the creature are unable to casting any more spell. **Mana Fatigue** can be reduce by resting for 1 hour.
+### Mana Hungry
+Every creature can push to cast a spell until it become magically exhausted. At maximum capacity of **Mana Hungry**, the creature are unable to casting any more spell. **Mana Hungry** can be reduce by resting for 1 hour.
 
 ---
 
-# Combat Skills
+#Skills
 
-## Weapon Skills
+## Combat Skills
+
+### Weapon Skills:
 - Axe
 - Bow
 - Brawling
@@ -81,7 +85,7 @@ Every creature can push to cast a spell until it become magically exhausted. At 
 - Staff
 - Sword
 
-## Magic Skills
+### Magic Skills:
 - Aeromancy
 - Cryomancy
 - Geomancy
@@ -242,50 +246,55 @@ Armor are customized to the user making it have all types of effect. The most co
 
 The caster takes their **Magic Attack** and subtract the amount of **Upscales** imbued int their spell times five. For example, a caster with a **Magic Attack** of 75 **Upscales** a spell by 3, giving a penalty of 15 reducing the **Magic Attack** to a 60.
 
-If the caster fails the roll, the caster can choose to not cast the spell or cast it but take one **Mana Fatigue**.
+If the caster fails the roll, the caster can choose to not cast the spell or cast it but take one **Mana Hungry**.
 
-A creature with **Mana Fatigue** at full capacity, are unable cast any more spells until it reduces the **Mana Fatigue**.
+A creature with **Mana Hungry** at full capacity, are unable cast any more spells until it reduces the **Mana Hungry**.
 
-**Mana Fatigue** can be reduced by resting for 1 hour.
+**Mana Hungry** can be reduced by resting for 1 hour.
+
+## Spell Upscale properties
 
 ### Area
 
-Spell are focused in a small point at originating the effect. The caster can upscale the spell to increase the size of effect. It can be increased by any amount of times in one of following types of area:
-- +2m Radius / upscale;
-- +4m Cone / upscale;
-- +6m Line / upscale;
-> Any spell cast with a Line area, has always 2m width. For example, casting a effect in Line like a wall, the wall will have a lentgh of 6m and a width and height of 2m.
+Spell are focused in a small point at originating the effect. The caster can **Upscale** the spell to increase the size of effect. It can be increased by any amount of times in one of following types of area:
+
+**Sphere:** The effect extends every 1m radius for every upscale.
+
+**Cone:** The effect area goes in one direction in a 45ª angle extending every 3m.
+
+**Line:** The effect goes in a thin line every 6m and 5m width.
 
 ### Duration
 
-The effects of a spell occures for a split secong. The caster can upscale spell so the effect preciste for a longer period of time. It can be increase by time or while concentrate.
-- +1 Round / upscale;
-- Concentrate on one spell until it lose focus;
+The effects of a spell ocurse for a split second. The caster can **Upscale** spell so the effect persiste for a longer period of time. It can be increase by time or while concentrate.
+
+**Time:** Extends the Duration of a spell for 1 Round.
+
+**Concentration:** After casting the spell, it will persiste while it can succeed **Magic Attack** rolls or until it is dismissed. While concentrating every spell have a penalty by one stage.
 
 ### Range
 
-The spell has is origin on the caster since its energy is being manipulated by them. The caster can upscale spell make distance from them and the spell effect. It can increase the range by the following:
-- +2m Range / upscale;
+The spell has is origin on the caster since its energy is being manipulated by them. The caster can **Upscale** spell to make distance from them and the spell effect. It can increase the range by the following:
+
+**Range:** You can cast the spell 10m away from the caster.
 
 ### Damage
 
-Pain can be caused by weapons or emotion, spells do it both. The caster can upscale a spell making it deadlier. It can increase the damage by the following:
-- +1 Damage / upscale;
+Pain can be caused by weapons or spells. The caster can **Upscale** a spell making it deadlier. It can increase the damage by the following:
 
-The damage tpe will depend what element the caster is manipulating.
+**Damage:** Every spell can deal damage dealing 1 damage on the element type associated.
 
-### Elemental Effect
+## Elemental Effect
 
-Energy in spells create all type of effects depending on where the caster extract it. The caster can upscale a spell to create a elementar effect. It can increase the potency of the effect by the following:
-- +1 Stack of Elemental Effect / upscale;
+Energy in spells create all type of effects depending on where the caster is extracting it. The caster can **Upscale** a spell to create a elementar effect.
 
-Each element has its own effect.
-
+<!--
 ### Astralmancy
 
 - +1 Echo Stack / upscale
 > Whenever a creature is hit by a spell while having an Echo stack, the spell increases one of its properties like an upscale. <br>
 > At the moment the spell hits, all echo spells are consumed and the caster choose the properties that are upscaled by the number of Echo stacks.
+-->
 
 ### Aeromancy
 
